@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore neural networks on iPhone. Find answers, troubleshoot downloads and contact the developer.">
+<meta name="referrer" content="no-referrer">
+<title>Help and support · Neuron Lab</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="11" fill="#5041e9"/><path d="m9 13 11 16 11-16z" stroke="#d5ff91" stroke-width="2.5" stroke-dasharray="2 2" fill="none"/><g fill="#fff"><circle cx="9" cy="13" r="4.5"/><circle cx="31" cy="13" r="4.5"/><circle cx="20" cy="29" r="4.5"/></g></svg>Neuron Lab</a><nav aria-label="Language"><a lang="ru" hreflang="ru" href="../ru/index.html">Русский</a><a lang="en" hreflang="en" href="../en/index.html" aria-current="page">English</a><a lang="es" hreflang="es" href="../es/index.html">Español</a></nav></div></header>
+<main class="wrap"><nav class="menu" aria-label="Sections"><a href="index.html" aria-current="page">Help and support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of Use</a></nav>
+<div class="hero"><span class="kicker">Neuron Lab · iPhone</span><h1>Help and support</h1><p>Explore neural networks on iPhone. Find answers, troubleshoot downloads and contact the developer.</p></div>
+<section class="contact"><h2>Support and privacy contact</h2><a href="mailto:support@pythilo.com?subject=Neuron%20Lab">support@pythilo.com</a><p>Tell us what happened and how to reproduce it. Include the iPhone model, iOS version and app version. Please omit private chats and hide personal details in screenshots.</p></section>
+<h2>About the app</h2><article>
+<section><h2>A lab on your iPhone</h2><p>Explore 52 lessons and 31 simulations. See how models learn to answer questions, recognize objects in photos and create images from text.</p></section>
+<section><h2>Chat and images</h2><p>Install Qwen or Gemma from the catalog or import a compatible GGUF. The llama.cpp engine runs offline on your iPhone. Qwen3.5 can analyze photos with an additional download. Use Stable Diffusion or, on supported devices, Image Playground to create images.</p></section>
+<section><h2>Three architectures</h2><p>In My Models, compare three networks on the same text. A multilayer perceptron (MLP) reads a whole window, a recurrent network (RNN) updates memory after each token, and an attention model weighs connections. These networks run in Swift and train separately from Chat.</p></section>
+<section><h2>Reading the screen</h2><p>The probability bars, loss chart and Token journey use real model calculations. The waves on the card are decorative. Some experiments use fixed numbers so you can check the results by hand.</p></section>
+<section><h2>Try the vision lab</h2><p>In Lessons, open How AI recognizes objects. Cover the ball’s center and compare Apple Vision scores. A separate calculation measures the share of colorful pixels. Open How AI draws from text to see how the same noise can become different shapes.</p></section>
+</article>
+<h2>Common questions</h2>
+<article>
+<section><h2>Can I start without downloading models?</h2><p>On the Model tab, train Robot and pirate for 200 steps. Switch the character and compare the predicted drink. Lessons and simulations are available immediately. Local chat and Stable Diffusion need separate downloads.</p></section>
+<section><h2>A download stopped</h2><p>Check your connection and free storage, then try again on Wi-Fi. Stable Diffusion 1.5 is about 1.57 GB and needs 3.5 GB free to install. If memory is tight, choose a smaller chat model. Remove unused models from their catalog.</p></section>
+<section><h2>How does the model learn to answer?</h2><p>In Lessons, open How LLMs learn to answer. Compare predictions before and after training on a sample museum reply. Use search to go straight to SFT, RLHF or DPO.</p></section>
+<section><h2>Which model should I choose?</h2><p>For chat and photos, try Qwen3.5 0.8B or 2B. For code, try Qwen2.5 Coder 1.5B. For text, compare Gemma 3 1B and Gemma 4 E2B. The latter takes about 2.54 GB and is intended for iPhones with 8 GB of RAM or more. Both Gemma models are available only from the catalog.</p></section>
+<section><h2>How do I ask about a photo?</h2><p>Choose Qwen3.5 from the catalog. In Chat, tap + and choose Ask about a photo. Download the matching vision module the first time. Pick a photo and ask a question. Check the answer against the original, as the model can miss details or misread text.</p></section>
+<section><h2>How do I create an image?</h2><p>Tap + in Chat or open the studio from the catalog. Describe the scene in English. Stable Diffusion 1.5 runs on your iPhone after download. In Image Playground, choose a style and accept the result in Apple’s sheet. This requires internet on iOS 27. From the studio, save an image to Files, share it or delete it.</p></section>
+<section><h2>How do I resume a previous chat?</h2><p>Tap the model name at the top of Chat and select an installed model. Each keeps its own conversation when you update the app. Under Earlier models you can download Qwen3 0.6B, Qwen2.5 0.5B Instruct and Qwen2.5 Coder 0.5B.</p></section>
+<section><h2>How do I ask for code?</h2><p>Try “Write merge sort in Rust.” To switch languages, follow up with “Now in Python.” If the model loses track, repeat the task and language in one message. Chat displays headings, lists, bold text and inline code. Syntax highlighting appears as the model writes. Wrap long lines or copy a block with its original indentation. Review the code before running it.</p></section>
+<section><h2>How do I continue a reply?</h2><p>Tap Continue below the last reply, even if the model finished on its own. New text appears in the same message. For completed code, the model may add a usage example. The circular arrow replaces the entire answer.</p></section>
+<section><h2>How do I change reply length?</h2><p>Open Chat settings and choose Reply limit. The default is 4,096 tokens. Choose from 64 to 8,192. Auto-continue can finish code or move to the next context window within that limit. The model may finish sooner. Your question, history and reply share a context window of up to 8,192 tokens, depending on the model and device.</p></section>
+<section><h2>Can I use my own GGUF?</h2><p>In the model picker, tap Import GGUF and choose one GGUF v3 file in Files. The limits are 2.2 GB and 2 billion stored parameters. Compatible models include Qwen2, Qwen3, Qwen3.5 (0.8B and 2B, text only) and Llama with ChatML or Llama 3 templates. Leave room for a local copy.</p></section>
+<section><h2>Why does chat forget details?</h2><p>Each model has its own history of up to 30 recent questions and replies. For each reply, the model sees only the recent messages that fit in its context. Repeat important details in your question.</p></section>
+<section><h2>Where are the training examples?</h2><p>Tap the stack icon on the Model tab. Open an example under Models to train. Train it for 200 steps, then use ⇄ to switch prompts and compare predictions.</p></section>
+<section><h2>Why does my training model repeat words?</h2><p>The model draws words from its training text. Try more varied examples, check the prompt and set temperature to 0.6. Temperature changes how words are sampled without adding knowledge.</p></section>
+<section><h2>How do I keep my results?</h2><p>Models are saved automatically. When editing the text or context of a trained model, choose “Create a separate model”. To return to the original, tap the stack icon in the Model tab.</p></section>
+<section><h2>How do I train on my text?</h2><p>Tap + in the Model tab, name the model and enter one sentence per line. You can enter up to 6,000 characters. The 256 most frequent words and symbols enter the vocabulary. Add a prompt and tap Create.</p></section>
+</article>
+</main><footer class="wrap"><p>Neuron Lab · Developer · Serhii Ziborov</p><p><a href="mailto:support@pythilo.com?subject=Neuron%20Lab">support@pythilo.com</a></p></footer></body></html>
